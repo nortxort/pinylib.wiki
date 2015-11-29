@@ -1,0 +1,13 @@
+**Requirements/Dependencies for PinyLib**
+
+There are 3 dependencies this tinychat library/bot requires for basic functionality, this being:
+
+* Requests
+* Isodate
+* Colorama
+
+The modules stated above can be installed through your command terminal i.e. command prompt (for windows users) or terminal (linux/mac users). 
+
+The normal _pip install_ (module name here) , should be the default command to install a module into your existing Python 2.7 installation. E.g. _pip install requests_. Alternatively, _easy_install_ can be used to install these modules e.g. _easy_install colorama_.
+
+**NOTE:** The terminal, in the event that python is not a default environmental variable on your computer, should be set to the Python 2.7 installation folder (on Windows: **C:\Python27\**).
