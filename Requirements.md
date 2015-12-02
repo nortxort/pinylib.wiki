@@ -1,10 +1,11 @@
 **Requirements/Dependencies for PinyLib**
 
-There are 3 dependencies this tinychat library/bot requires for basic functionality, this being:
+There are 4 dependencies this tinychat library/bot requires for basic functionality, this being:
 
-* Requests
-* Isodate
-* Colorama
+* pyamf
+* requests
+* isodate
+* colorama
 
 The modules stated above can be installed through your command terminal i.e. command prompt (for windows users) or terminal (linux/mac users). 
 
