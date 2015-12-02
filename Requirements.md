@@ -11,6 +11,6 @@ The modules stated above can be installed through your command terminal i.e. com
 
 The normal _pip install_ (module name here) , should be the default command to install a module into your existing Python 2.7 installation. E.g. _pip install requests_. Alternatively, _easy_install_ can be used to install these modules e.g. _easy_install colorama_.
 
-**PyAMF**: In the case of PyAMF, you can alternatively download the PyAMF folder from [here](https://pypi.python.org/pypi/PyAMF), and extract and place it in the directory with the bot.
+**PyAMF**: In the case of PyAMF, you can alternatively download the PyAMF folder from [here](https://pypi.python.org/pypi/PyAMF), and extract and place it in the directory with the bot files.
 
 **NOTE:** The terminal, in the event that python is not a default environmental variable on your computer, should be set to the Python 2.7 installation folder (on Windows: **C:\Python27\**).
