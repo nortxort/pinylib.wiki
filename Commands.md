@@ -1,1 +1,1 @@
-coming soon..
+All commands will be available here, once the bot is completely stable and all pending errors are fixed.
