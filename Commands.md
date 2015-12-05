@@ -1,4 +1,4 @@
-#### Owner commands.
+#### Room owner commands.
 **!kill** - kills the bot.
 
 **!reboot** - reboots the bot.
@@ -86,7 +86,7 @@
 **!8ball** (yes/no question) - magic eight ball answers to yes/no questions.
 
 ## PM commands.
-#### Owner PM commands.
+#### Room owner PM commands.
 **!key** (new key) - sets a new secret key or shows the current key. If no new key is provided, the current key is shown.
 
 **!clrbn** - clears the bad nicks file.
