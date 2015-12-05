@@ -1,1 +1,114 @@
-All commands will be available here, once the bot is completely stable and all pending errors are fixed.
+#### Owner commands.
+**!kill** - kills the bot.
+
+**!reboot** - reboots the bot.
+
+#### Moderator and bot controller commands.
+**!close** (username) - closes a users broadcast.
+
+**!clear** - clears the chatbox.
+
+**!skip** - plays next tune in the playlist.
+
+**!up** - cams the bot up.
+
+**!down** - cams the bot down.
+
+**!nick** (nickname) - gives the bot a new nick name.
+
+**!topic** (topic) - sets the room topic.
+
+**!kick** (username) - kicks a user out of the room.
+
+**!ban** (username) - bans a user from the room.
+
+**!bn** (username) - adds a username to the bad nicks file.
+
+**!rmbn** (username) - removes a username from the bad nicks file.
+
+**!bs** (word) - adds a word to the bad words file.
+
+**!rmbs** (word) - removes a word from the bad words file.
+
+**!ba** (account name) - adds an account to the bad accounts file.
+
+**!rmba** (account name) - removes an account from the bad accounts file.
+
+**!list** (list type) - shows info about different lists/files.
+
+**!uinfo** (username) - shows info about a room user.
+
+**!ytsrc** (search term) - searches youtube for videos matching the search term and displays 5 results in chat.
+
+**!plys** (0-4) - plays a tune from the youtube search.
+
+**!adls** (0-4) - adds a tune from the youtube search to the playlist.
+
+#### Public commands.
+**!about** - makes the bot post a link to a readme or other info page about the bot.
+
+**!help** - makes the bot post a link to this page.
+
+**!plugin** - makes the bot post a link to a tinychat modified "Flash Game Maximizer" firefox plugin.
+
+**!uptime** - shows how long the bot has been online.
+
+**!pmme** - opens a PM session with the bot.
+
+**!plstat** - shows info about the playlist.
+
+**!next?** - shows the next tune in the playlist.
+
+**!adl** (youtube title, link or id) - adds a youtube to the playlist.
+
+**!adlsc** (soundcloud title or id) - adds a soundcloud to the playlist.
+
+**!ply** (youtube title, link or id) - play a youtube.
+
+**!sply** (youtube title, link or id) - plays a youtube only visible to the user issuing the command.
+
+**!plysc** (soundcloud title or id) - plays a soundcloud.
+
+**!splysc** (soundcloud title or id) - plays a soundcloud only visible to the user issuing  the command.
+
+**!spy** (roomname) - shows status of a room. 
+
+**!usrspy** (account) - shows status of a tinychat account.
+
+**!urb** (search term) - finds a definition of a search term on urbandictionary.
+
+**!wea** (city country) - shows weather data for a given city.
+
+**!ip** (ip address or domain) - traces IP or domain.
+
+**!cn** - finds a random Chuck Norris quote/joke.
+
+**!8ball** (yes/no question) - magic eight ball answers to yes/no questions.
+
+## PM commands.
+#### Owner PM commands.
+**!key** (new key) - sets a new secret key or shows the current key. If no new key is provided, the current key is shown.
+
+**!clrbn** - clears the bad nicks file.
+
+**!clrbs** - clears the bad words file.
+
+**!clrba** - clears the bad accounts file.
+
+
+#### Moderator and bot controller PM commands.
+**!op** (username) (key) - make another user a bot controller.
+
+**!deop** (username) (key) - remove bot control from a user.
+
+**!nocam** (key) - allows/disallows broadcasting. Users will be closed if disallowed.
+
+**!noguest** (key) - allow/disallow guests to join the room. User will be kicked if disallowed.
+
+**!skip** - plays next tune in the playlist.
+
+#### Public PM commands.
+**!opme** (key) - makes a user a bot controller. A valid key is needed.
+
+**!pm** (username) (message) - works like a bridge between two users not signed in.
+
