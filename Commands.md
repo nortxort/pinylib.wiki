@@ -49,7 +49,7 @@
 
 **!help** - makes the bot post a link to this page.
 
-**!plugin** - makes the bot post a link to a tinychat modified "Flash Game Maximizer" firefox plugin.
+**!plugin** - makes the bot post a link to the tinychat modified "Flash Game Maximizer" firefox plugin.
 
 **!uptime** - shows how long the bot has been online.
 
