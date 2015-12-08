@@ -10,10 +10,6 @@
 
 **!skip** - plays next tune in the playlist.
 
-**!up** - cams the bot up.
-
-**!down** - cams the bot down.
-
 **!nick** (nickname) - gives the bot a new nick name.
 
 **!topic** (topic) - sets the room topic.
@@ -100,6 +96,10 @@
 **!op** (username) (key) - make another user a bot controller.
 
 **!deop** (username) (key) - remove bot control from a user.
+
+**!up** (key) - cams the bot up.
+
+**!down** (key) - cams the bot down.
 
 **!nocam** (key) - allows/disallows broadcasting. Users will be closed if disallowed.
 
