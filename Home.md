@@ -2,7 +2,7 @@ The pinylib module provides functions/methods and classes to create a successful
 
 The core file (tinychat.py) is somewhat build over a file made by [MegaLoler](http://pastebin.com/u/MegaLoler) and can be found [here](http://pastebin.com/0CYCisB5). Since this file is from 2012, a lot of modifications has been made to reflect the changes tinychat has made over the years. The module also comes with an example as to how a bot **could** look like (bot_example.py). The bot_example file has some commands you can find [here](https://github.com/nortxort/pinylib/wiki/Commands). **It is highly encouraged to change this file to what ever fit your needs.**
 
-##### Thanks to the following people, who in someway or another has made this project possible.
+##### Thanks to the following people, who in someway or another has contributed to this project.
 [MegaLoler](http://pastebin.com/u/MegaLoler)
 
 [prekageo](https://github.com/prekageo/rtmp-python)
