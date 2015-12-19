@@ -9,6 +9,8 @@ The core file (tinychat.py) is somewhat build over a file made by [MegaLoler](ht
 
 [Anorov](https://github.com/Anorov/PySocks)
 
+[Autotonic](https://github.com/Autotonic)
+
 [notnola](https://github.com/notnola)
 
 [TechWhizZ199](https://github.com/TechWhizZ199)
