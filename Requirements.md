@@ -13,4 +13,4 @@ The normal _pip install_ (module name here) , should be the default command to i
 
 **PyAMF**: In the case of PyAMF, you can alternatively download the PyAMF folder from [here](https://pypi.python.org/pypi/PyAMF), and extract and place it in the directory with the bot files.
 
-**NOTE:** The terminal, in the event that python is not a default environmental variable on your computer, should be set to the Python 2.7 installation folder (on Windows: **C:\Python27\**).
+**NOTE:** The terminal, in the event that python is not a default environmental variable on your computer; should be set to the Python 2.7 installation folder (on Windows: **C:\Python27\**).
