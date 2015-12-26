@@ -2,10 +2,10 @@
 
 There are 4 dependencies this tinychat library/bot requires for basic functionality, these being:
 
-* PyAMF
-* requests
-* isodate
-* colorama
+* [PyAMF](https://github.com/hydralabs/pyamf)
+* [requests](https://github.com/kennethreitz/requests)
+* [isodate](https://github.com/gweis/isodate)
+* [colorama](https://github.com/tartley/colorama)
 
 The modules stated above can be installed through your command terminal i.e. command prompt (for Windows users) or terminal (Linux/Mac users). 
 
