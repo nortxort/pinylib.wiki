@@ -10,6 +10,10 @@
 
 **!skip** - plays next tune in the playlist.
 
+**!rpl** - replays the last played tune.
+
+**!cm** - closes the currently playing media. 
+
 **!nick** (nickname) - gives the bot a new nick name.
 
 **!topic** (topic) - sets the room topic.
@@ -34,11 +38,9 @@
 
 **!uinfo** (username) - shows info about a room user.
 
-**!ytsrc** (search term) - searches youtube for videos matching the search term and displays 5 results in chat.
+**!yts** (search term) - searches youtube for videos matching the search term and displays 5 results in chat.
 
-**!plys** (0-4) - plays a tune from the youtube search.
-
-**!adls** (0-4) - adds a tune from the youtube search to the playlist.
+**!pyts** (0-4) - plays a tune from the youtube search.
 
 #### Public commands.
 **!about** - makes the bot post a link to a readme or other info page about the bot.
@@ -47,25 +49,25 @@
 
 **!plugin** - makes the bot post a link to the tinychat modified "Flash Game Maximizer" firefox plugin.
 
-**!uptime** - shows how long the bot has been online.
+**!t** - shows how long the bot has been online.
 
 **!pmme** - opens a PM session with the bot.
 
-**!plstat** - shows info about the playlist.
+**!q** - shows info about the playlist.
 
-**!next?** - shows the next tune in the playlist.
+**!n** - shows the next tune in the playlist.
 
 **!adl** (youtube title, link or id) - adds a youtube to the playlist.
 
 **!adlsc** (soundcloud title or id) - adds a soundcloud to the playlist.
 
-**!ply** (youtube title, link or id) - play a youtube.
+**!yt** (youtube title, link or id) - plays a youtube or adds it to the playlist.
 
-**!sply** (youtube title, link or id) - plays a youtube only visible to the user issuing the command.
+**!pyt** (youtube title, link or id) - plays a youtube only visible to the user issuing the command.
 
-**!plysc** (soundcloud title or id) - plays a soundcloud.
+**!sc** (soundcloud title or id) - plays a soundcloud or adds it to the playlist.
 
-**!splysc** (soundcloud title or id) - plays a soundcloud only visible to the user issuing  the command.
+**!psc** (soundcloud title or id) - plays a soundcloud only visible to the user issuing  the command.
 
 **!spy** (roomname) - shows status of a room. 
 
