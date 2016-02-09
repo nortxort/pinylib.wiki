@@ -40,7 +40,7 @@
 
 **!yts** (search term) - searches youtube for videos matching the search term and displays 5 results in chat.
 
-**!pyts** (0-4) - plays a tune from the youtube search.
+**!pyts** (0-4) - plays a tune from the youtube search or adds it to the playlist.
 
 #### Public commands.
 **!about** - makes the bot post a link to a readme or other info page about the bot.
