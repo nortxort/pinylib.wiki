@@ -57,10 +57,6 @@
 
 **!n** - shows the next tune in the playlist.
 
-**!adl** (youtube title, link or id) - adds a youtube to the playlist.
-
-**!adlsc** (soundcloud title or id) - adds a soundcloud to the playlist.
-
 **!yt** (youtube title, link or id) - plays a youtube or adds it to the playlist.
 
 **!pyt** (youtube title, link or id) - plays a youtube only visible to the user issuing the command.
@@ -71,7 +67,7 @@
 
 **!spy** (roomname) - shows status of a room. 
 
-**!usrspy** (account) - shows status of a tinychat account.
+**!acspy** (account) - shows status of a tinychat account.
 
 **!urb** (search term) - finds a definition of a search term on urbandictionary.
 
