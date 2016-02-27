@@ -18,7 +18,9 @@
 
 **!rpl** - replays the last played tune.
 
-**!cm** - closes the currently playing media. 
+**!cm** - closes the currently playing media.
+
+**!cpl** - clears the playlist for all items.
 
 **!nick** (nickname) - gives the bot a new nick name.
 
