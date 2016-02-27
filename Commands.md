@@ -4,6 +4,12 @@
 **!reboot** - reboots the bot.
 
 #### Moderator and bot controller commands.
+**!top** (number) - creates a playlist from the most played tunes on last.fm
+
+**!ran** (number) - creates a playlist from tunes other people are listening to on last.fm
+
+**!tag** (search term) - searches last.fm for tunes matching the search term and creates a playlist.
+
 **!close** (username) - closes a users broadcast.
 
 **!clear** - clears the chatbox.
@@ -46,8 +52,6 @@
 **!about** - makes the bot post a link to a readme or other info page about the bot.
 
 **!help** - makes the bot post a link to this page.
-
-**!plugin** - makes the bot post a link to the tinychat modified "Flash Game Maximizer" firefox plugin.
 
 **!t** - shows how long the bot has been online.
 
