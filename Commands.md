@@ -16,6 +16,8 @@
 
 **!skip** - plays next tune in the playlist.
 
+**!del** (number or comma separated list of numbers) - deletes one or more tracks from the playlist.
+
 **!rpl** - replays the last played tune.
 
 **!cm** - closes the currently playing media.
