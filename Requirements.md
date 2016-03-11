@@ -2,7 +2,7 @@
 
 The recommended python interpreter is python 2.7
 
-There is 3 dependencies tinylib requires to work, these being:
+There is 3 dependencies pinylib requires to work, these being:
 
 * [PyAMF](https://github.com/hydralabs/pyamf)
 * [requests](https://github.com/kennethreitz/requests)
