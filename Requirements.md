@@ -1,6 +1,6 @@
 **Requirements/Dependencies for PinyLib**
 
-There are 3 dependencies this tinychat library/bot requires for basic functionality, these being:
+There are 3 dependencies this tinychat library requires for basic functionality, these being:
 
 * [PyAMF](https://github.com/hydralabs/pyamf)
 * [requests](https://github.com/kennethreitz/requests)
