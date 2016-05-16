@@ -53,7 +53,7 @@
 **!pyts** (0-4) - plays a tune from the youtube search or adds it to the playlist.
 
 #### Public commands.
-**!about** - makes the bot post a link to a readme or other info page about the bot.
+**!v** - shows version info.
 
 **!help** - makes the bot post a link to this page.
 
@@ -64,6 +64,8 @@
 **!q** - shows info about the playlist.
 
 **!n** - shows the next tune in the playlist.
+
+**!np** - shows info about the currently playing media.
 
 **!yt** (youtube title, link or id) - plays a youtube or adds it to the playlist.
 
@@ -110,6 +112,8 @@
 **!nocam** (key) - allows/disallows broadcasting. Users will be closed if disallowed.
 
 **!noguest** (key) - allow/disallow guests to join the room. User will be kicked if disallowed.
+
+**!newusers** (key) - allow/disallow newusers to join the room.
 
 **!skip** - plays next tune in the playlist.
 
