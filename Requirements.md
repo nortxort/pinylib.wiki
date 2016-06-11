@@ -2,11 +2,12 @@
 
 The recommended python interpreter is python 2.7
 
-There is 3 dependencies pinylib requires to work, these being:
+There is 4 dependencies pinylib requires to work, these being:
 
 * [PyAMF](https://github.com/hydralabs/pyamf)
 * [requests](https://github.com/kennethreitz/requests)
 * [colorama](https://github.com/tartley/colorama)
+* [BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/)
 
 The modules stated above can be installed through your command terminal i.e. command prompt (for Windows users) or terminal (Linux/Mac users). 
 
