@@ -1,3 +1,18 @@
+#### Super mod commands.
+*super mod commands are ONLY available if the bot is using the room owner account.*
+
+**!mod** (account name) - make a tinychat account a room moderator.
+
+**!rmod** (account name) - remove a tinychat account from the room moderators.
+
+**!dir** - toggles if the room should be shown on the directory.
+
+**!p2t** - toggles if the room should be in push2talk mode.
+
+**!gr** - toggles if the room should be in greenroom mode.
+
+**!crb** - clear all room bans.
+
 #### Room owner commands.
 **!kill** - kills the bot.
 
@@ -90,6 +105,12 @@
 **!8ball** (yes/no question) - magic eight ball answers to yes/no questions.
 
 ## PM commands.
+#### Super mod PM commands.
+*super mod PM commands are ONLY available if the bot is using the room owner account.*
+
+**!rp** (room password) - sets a room password for the room.
+
+**!bp** (broadcast password) - sets a broadcast password.
 #### Room owner PM commands.
 **!key** (new key) - sets a new secret key or shows the current key. If no new key is provided, the current key is shown.
 
@@ -113,11 +134,15 @@
 
 **!noguest** (key) - allow/disallow guests to join the room. User will be kicked if disallowed.
 
+**!guestnick** (key) - allow/disallow guest nicks to join. User will be kicked if disallowed.
+
 **!newusers** (key) - allow/disallow newusers to join the room.
 
 **!skip** - plays next tune in the playlist.
 
 #### Public PM commands.
+**!sudo** (super key) - make a user super mod. *only available if bot is using the room owner account.* 
+
 **!opme** (key) - makes a user a bot controller. A valid key is needed.
 
 **!pm** (username) (message) - works like a bridge between two users not signed in.
