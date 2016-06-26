@@ -1,3 +1,4 @@
+All commands are shown with the default command prefix ```!```
 #### Super mod commands.
 *super mod commands are ONLY available if the bot is using the room owner account.*
 
