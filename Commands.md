@@ -19,6 +19,8 @@
 **!reboot** - reboots the bot.
 
 #### Moderator and bot controller commands.
+**!rs** - shows the current room settings. (bot must be using room owner account)
+
 **!top** (number) - creates a playlist from the most played tunes on last.fm
 
 **!ran** (number) - creates a playlist from tunes other people are listening to on last.fm
