@@ -10,7 +10,7 @@ The default settings should work in most cases, but you can change them as you s
 **debug\_mode** - Setting this to True will show additional info and errors in the console.
 **NOTE:** *If chat\_logging is set to True, then this information will also be in the chat log.*
 
-**debug\_to\_file** - This is not to be confused with chat\_logging or debug\_mode. Setting this to True, will log information from core files in pinylib and it's sub modules. The name of the debug file can be set with *debug\_file\_name*. The location of this log will be in the root directory. It is not recommended to leave this set to True for a long periode of time, as this file can get rather big. **NOTE:** *It is only possible to use this, if you are running pinylib.py as the main file. If you plan on sub classing pinylib.py, then you must create a logger inside your subclass.*
+**debug\_to\_file** - This is not to be confused with chat\_logging or debug\_mode. Setting this to True, will log information from core files in pinylib and it's sub modules. The name of the debug file can be set with *debug\_file\_name*. The location of this log will be in the root directory. It is not recommended to leave this set to True for a long period of time, as this file can get rather big. **NOTE:** *It is only possible to use this, if you are running pinylib.py as the main file. If you plan on sub classing pinylib.py, then you must create a logger inside your subclass.*
 
 **console\_colors** - Setting this to True, will use colors in the console for different events that may occur in the chat.
 
@@ -20,7 +20,7 @@ The default settings should work in most cases, but you can change them as you s
 
 **reset\_time** - This has no effect when running pinylib.py as main. 
 
-**reconnect\_delay** - In the event that pinylib should encount an error it can not recover from, pinylib will try to reconnect when this time has elapsed. The time is in secconds. This time will increase every time a reconnect is done, however should the time get larger then 30 minutes, then the time will be reset to it's original time.
+**reconnect\_delay** - In the event that pinylib should en count an error it can not recover from, pinylib will try to reconnect when this time has elapsed. The time is in seconds. This time will increase every time a reconnect is done, however should the time get larger then 30 minutes, then the time will be reset to it's original time.
 
 **auto\_job\_interval** - The time interval for *enable\_auto\_job*. The time is in seconds, and the default value is 300 (5 minutes).
 
