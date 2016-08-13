@@ -11,7 +11,7 @@ There is 3 dependencies pinylib requires to work, these being:
 
 The modules stated above can be installed through your command terminal i.e. command prompt (for Windows users) or terminal (Linux/Mac users). 
 
-The normal `pip install modulename`, should be the default command to install a module into your existing Python 2.7 installation. e.g. `pip install requests`. Alternatively, *easy_install* can be used to install these modules with e.g. `easy_install colorama`.
+The normal `pip install module name`, should be the default command to install a module into your existing Python 2.7 installation. e.g. `pip install requests`. Alternatively, *easy_install* can be used to install these modules with e.g. `easy_install colorama`.
 
 Alternatively you could download each module one by one, unpack them and then place them in the root directory of pinylib.
 
