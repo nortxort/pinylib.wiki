@@ -1,4 +1,3 @@
-## Pinylib configuration
 Pinylib's settings have been moved to their own file [config.py](https://github.com/nortxort/pinylib/blob/master/config.py) since version 6.0.0. The settings names have been preserved for the most, but are now capitalized. The default settings should work in most cases, but you can change them as you see fit.
 
 **SWF\_VERSION** - The current swf file that tinychat uses. To get the version number you can go in to any room and do the command `/version` the chat will respond with something like:
